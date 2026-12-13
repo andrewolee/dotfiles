@@ -1,7 +1,7 @@
 return {
     "mason-org/mason-lspconfig.nvim",
     opts = {
-        ensure_installed = { "lua_ls", "omnisharp" },
+        ensure_installed = { "lua_ls", "omnisharp", "pyright" },
         automatic_enable = {
             exclude = { "stylua" },
         },
