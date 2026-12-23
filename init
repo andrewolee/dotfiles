@@ -70,6 +70,9 @@ configure nvim nvim $HOME/.config/nvim
 # Git
 configure git git/.gitconfig $HOME/.gitconfig
 
+# Claude Code
+configure claude claude/CLAUDE.md $HOME/.claude/CLAUDE.md
+
 # Zsh
 configure_shell zsh zsh/.zshrc $HOME/.zshrc
 

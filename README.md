@@ -14,6 +14,8 @@
 
     - Git
 
+    - Claude Code (global `CLAUDE.md`)
+
     - Zsh and Bash (machine-specific settings go in `~/.zshrc.local` or `~/.bashrc.local`)
 
     Tools that aren't installed are skipped.

@@ -1,0 +1,5 @@
+- Never install anything without my OK, including indirect installs (npm, pip, editor plugins). Show me what it adds first.
+- Avoid code comments. Add one only when the code can't make the reason clear, and keep it succinct.
+- Keep implementations simple: the simplest solution that solves the problem. No abstractions, options or error handling for cases that can't happen or that I didn't ask about.
+- Code should read as if the final design was the plan from the start. When we change direction, rework it to fit instead of patching on top, and remove what's left of earlier attempts: dead code, unused fallbacks, names like `newX` or `v2`, comments about what changed.
+- If I only ask a question, answer it without changing files.
