@@ -72,3 +72,6 @@ configure git git/.gitconfig $HOME/.gitconfig
 
 # Zsh
 configure_shell zsh zsh/.zshrc $HOME/.zshrc
+
+# Bash
+configure_shell bash bash/.bashrc $HOME/.bashrc

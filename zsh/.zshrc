@@ -1,12 +1,5 @@
 # Machine-local secrets/overrides (not tracked in source control)
 [[ -f ~/.zshrc.local ]] && source ~/.zshrc.local
 
-# Aliases
-alias cls=clear
-alias vi=nvim
-alias vim=nvim
-
-# Start tmux
-if command -v tmux >/dev/null && [[ -z "$TMUX" ]]; then
-    tmux attach >/dev/null || tmux >/dev/null
-fi
+# Shared config (path is relative to this file)
+source "${${(%):-%x}:A:h}/../shell/common.sh"
